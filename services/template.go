@@ -2,6 +2,7 @@ package services
 
 import (
 	"errors"
+	"fmt"
 	"strings"
 	"time"
 
@@ -27,10 +28,12 @@ func (s *Service) CreateTemplate(id, content string) (*TemplateResponse, error) 
 	t := &models.Template{
 		ID:        id,
 		Content:   content,
+		IsDeleted: false,
 		CreatedAt: time.Now(),
 	}
 
 	if err := s.repo.SaveTemplate(t); err != nil {
+		fmt.Println("from template")
 		return nil, err
 	}
 

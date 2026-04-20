@@ -22,8 +22,6 @@ This service is structured using standard Go **Clean Architecture** patterns:
 1. **Configure Environment Variables:**
    We strictly use a `.env` file to prevent pushing credentials into git. Create a `.env` file in the root folder with the following structure:
    ```env
-   # MongoDB
-   MONGO_URI=mongodb+srv://<username>:<password>@<cluster-url>/?appName=testCluster
 
    # SMTP Email
    SMTP_HOST=smtp.gmail.com
@@ -59,3 +57,4 @@ Once running, navigate to the Swagger UI to see active interactive documentation
 * `POST /notifications` - Generate a new notification for a user via a template.
 * `GET /notifications/user/{user_id}` - Fetch user notifications.
 * `PATCH /notifications/{id}/read` - Mark a notification as read.
+# notification_service

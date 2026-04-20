@@ -32,11 +32,11 @@ func New(r Repository) *Service {
 		repo:      r,
 		providers: make(map[string]providers.Provider),
 	}
-	
+
 	// Register currently supported providers
 	s.providers["email"] = providers.NewEmailProvider()
 	s.providers["sms"] = providers.NewSMSProvider()
-	
+
 	return s
 }
 

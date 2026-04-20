@@ -1,0 +1,8 @@
+2026/04/20 11:37:03 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: 15MB_test.csv
+2026/04/20 11:44:33 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: 15MB_test.csv
+2026/04/20 11:53:48 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: 15MB_test.csv
+2026/04/20 12:07:29 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: 15MB_test.csv
+2026/04/20 12:08:19 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: 15MB_test.csv
+2026/04/20 12:18:34 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: 15MB_test.csv
+2026/04/20 12:27:13 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: test_10mb.csv
+2026/04/20 12:36:04 [ERROR] message=cannot download file from Cloudinary: Get "": unsupported protocol scheme "" with retry count:  and file name: test_10mb.csv
